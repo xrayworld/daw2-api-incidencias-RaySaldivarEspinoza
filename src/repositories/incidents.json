@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Memory leak in PDF invoice generator module",
+    "priority": "high",
+    "resolved": false
+  },
+  {
+    "id": 2,
+    "title": "Dark mode preference resets after page reload",
+    "priority": "low",
+    "resolved": false
+  },
+  {
+    "id": 3,
+    "title": "Database timeout during CSV export above 10000 rows",
+    "priority": "high",
+    "resolved": false
+  },
+  {
+    "id": 5,
+    "title": "OAuth login fails when cookies are blocked",
+    "priority": "high",
+    "resolved": false
+  }
+]

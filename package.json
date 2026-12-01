@@ -1,0 +1,19 @@
+{
+  "name": "incidents-api",
+  "version": "1.0.0",
+  "description": "REST API for tracking software incidents using Astro, TypeScript, and JSON persistence",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "start": "node ./dist/server/entry.mjs"
+  },
+  "dependencies": {
+    "@astrojs/node": "latest",
+    "astro": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "typescript": "latest"
+  }
+}
